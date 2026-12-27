@@ -28,6 +28,32 @@
           "localizedDescription": ""
         }
       ]
+    },
+    {
+      "name": "YouTube",
+      "bundleIdentifier": "com.google.ios.youtube_safar",
+      "developerName": "",
+      "version": "21.46.3",
+      "versionDate": "2026-12-27",
+      "downloadURL": "https://github.com/jaknnalna/ipa-repo/releases/download/v21.46.3-com.google.ios.youtube_safar/YouTube_21.46.3_1798410613.ipa",
+      "size": 169243857,
+      "iconURL": "https://raw.githubusercontent.com/jaknnalna/ipa-repo/main/assets/com.google.ios.youtube_safar/icon.png",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/jaknnalna/ipa-repo/main/assets/com.google.ios.youtube_safar/shot-1798410799693-1.png",
+        "https://raw.githubusercontent.com/jaknnalna/ipa-repo/main/assets/com.google.ios.youtube_safar/shot-1798410799693-2.png",
+        "https://raw.githubusercontent.com/jaknnalna/ipa-repo/main/assets/com.google.ios.youtube_safar/shot-1798410799693-3.png"
+      ],
+      "localizedDescription": "",
+      "localizedDescriptionAR": "",
+      "versions": [
+        {
+          "version": "21.46.3",
+          "date": "2026-12-27",
+          "size": 169243857,
+          "downloadURL": "https://github.com/jaknnalna/ipa-repo/releases/download/v21.46.3-com.google.ios.youtube_safar/YouTube_21.46.3_1798410613.ipa",
+          "localizedDescription": ""
+        }
+      ]
     }
   ],
   "news": []
